@@ -2,7 +2,7 @@
 <h1 align="center">OmniGIS <sub><sup>Spatial</sup></sub></h1>
 <p align="center"><b>Edit, analyse and print geology maps on an office laptop.</b></p>
 <p align="center">
-  <a href="https://github.com/Aroharyo/omnigis/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-1.6.0-0AA9C0?style=flat-square"></a>
+  <a href="https://github.com/Aroharyo/omnigis/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-1.6.1-0AA9C0?style=flat-square"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%2F11-33434F?style=flat-square">
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-0AA9C0?style=flat-square">
   <img alt="Omni Platform stage" src="https://img.shields.io/badge/Omni%20Platform-DISCOVER%20%C2%B7%20MAP-33434F?style=flat-square">
@@ -12,7 +12,7 @@ The 2D map of the Omni Platform: geology maps, sections and field sheets, fast o
 
 ## Download
 
-The first public release is being prepared. Its installer and user guide will appear on the Releases page.
+Download `OmniGIS-Setup-1.6.1.exe` from the latest release below. (A 1.6 user guide is on the way.)
 
 **→ [Latest release](https://github.com/Aroharyo/omnigis/releases/latest)** · [All releases](https://github.com/Aroharyo/omnigis/releases) · [What's new](CHANGELOG.md)
 

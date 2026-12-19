@@ -5,10 +5,15 @@ User-facing release notes, newest first. Each version's installer and user guide
 
 ## [Unreleased]
 
-The first public release is being prepared: **version 1.6.0**. Its installer, user guide and IT pack will appear on the
-Releases page.
+## 1.6.1 — 2026-12-19 (first public release)
 
-## 1.6.0 — first public release (in preparation)
+The first public download. Same features as 1.6.0, prepared for release: the program is packaged with release hardening
+and the installer carries a proper licence. Your projects, files and settings are unchanged.
+
+**Download:** `OmniGIS-Setup-1.6.1.exe` (per-user install, no admin rights). Check it with `SHA256SUMS.txt`. For IT,
+`OmniGIS-1.6.1-IT_Pack.zip` has the network inventory, policy examples and bill of materials. A 1.6 user guide will follow.
+
+### Features (from 1.6.0)
 
 - **Download data:** 27 satellite and environment products in six groups, each showing its cell size in metres and its
   time span: radar, imagery, elevation models, fire and vegetation, land cover, rainfall and land surface temperature.
