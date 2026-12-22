@@ -2,34 +2,40 @@
 <h1 align="center">OmniGIS <sub><sup>Spatial</sup></sub></h1>
 <p align="center"><b>Edit, analyse and print geology maps on an office laptop.</b></p>
 <p align="center">
-  <a href="https://github.com/Aroharyo/omnigis/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-1.6.1-0AA9C0?style=flat-square"></a>
+  <a href="https://github.com/Aroharyo/omnigis/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/version-1.7.0-0AA9C0?style=flat-square"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%2F11-33434F?style=flat-square">
   <img alt="Offline first" src="https://img.shields.io/badge/offline-first-0AA9C0?style=flat-square">
   <img alt="Omni Platform stage" src="https://img.shields.io/badge/Omni%20Platform-DISCOVER%20%C2%B7%20MAP-33434F?style=flat-square">
 </p>
 
-The 2D map of the Omni Platform: geology maps, sections and field sheets, fast on an ordinary laptop. It opens OmniShed directly and sends layouts back to the field as KMZ or GeoPDF for OmniField.
+The 2D map of the Omni Platform: geology maps, sections and field sheets, fast on an ordinary laptop. It opens OmniShed directly and sends maps back to the field for OmniField and GPS units.
 
 ## Download
 
-Download `OmniGIS-Setup-1.6.1.exe` from the latest release below. (A 1.6 user guide is on the way.)
+Download `OmniGIS-Setup-1.7.0.exe` and the user guide (PDF, 179 pages) from the latest release below.
 
 **→ [Latest release](https://github.com/Aroharyo/omnigis/releases/latest)** · [All releases](https://github.com/Aroharyo/omnigis/releases) · [What's new](CHANGELOG.md)
 
 ## What it does
 
-- **125 analysis tools** in 19 families: vector, raster, terrain, hydrology, interpolation, geochemistry, structure,
-  drilling, remote sensing, network and cartography.
+- **Geological sections** along any line: ground from your DEM, map units at depth with apparent dips, faults, drill traces and
+  samples; terrain profiles in the same window. Vector PDF and SVG.
+- **Contacts from the terrain:** the trace of a plane from its strike and dip (rule of V), limits of volcanic deposits, outlines
+  of intrusions in hills.
+- **Structural analysis:** stereonet, rose, sets, direction and grade, Fry, fault slip and stress, slip tendency, fracture network.
+- **More than 130 tools:** vector, raster, terrain, hydrology, interpolation, geochemistry, structure, drilling, remote sensing,
+  network and cartography.
 - **Opens your data:** shapefiles, GeoPackage, SpatiaLite, Excel/CSV points, GeoJSON, KML/KMZ, GPX, DXF, GeoTIFF and other
-  grids, georeferenced pictures, OmniShed databases, and web map services (WMS/WMTS, REST map and feature services, WCS, XYZ tiles).
-- **Downloads data** for your map area: 27 satellite and environment products (radar, imagery, elevation, fire, vegetation,
-  land cover, rainfall, land temperature), plus gravity and satellite-altimetry grids.
+  grids, pictures and scans (placed with control points), OmniShed databases, and web map services (WMS/WMTS, REST map and feature services, WCS, XYZ tiles).
+- **Downloads data** for your map area: 28 satellite and environment products (radar, imagery, elevation up to 15 m, fire,
+  vegetation, land cover, rainfall, land temperature), plus gravity and satellite-altimetry grids.
 - **1,316 map symbols** plus 205 geology patterns, with national map symbols; rule-based symbology by colour, size and symbol.
 - **200+ coordinate systems,** including DGN95 and TM-3.
 - **Terrain:** multidirectional hillshade, slope and landforms, watersheds and basin morphometry, lineament extraction.
-- **Sections and stereonets** from OmniShed drillholes and structures.
+- **Curves:** draw and edit lines and polygons with anchors and handles (Bézier), with tracing and snapping.
 - **Workspaces:** save map displays under a name and switch between them.
-- **Layouts to the field** as KMZ or GeoPDF, plus PDF, SVG and GeoTIFF.
+- **To the field:** a light copy of the project for OmniField (Visync), KMZ maps for handheld GPS units, GeoPDF; plus PDF, SVG and
+  GeoTIFF.
 - **Fast:** half a million features in the speed test.
 
 ## Requirements

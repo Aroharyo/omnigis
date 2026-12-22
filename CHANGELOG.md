@@ -5,6 +5,36 @@ User-facing release notes, newest first. Each version's installer and user guide
 
 ## [Unreleased]
 
+## 1.7.0 — 2026-12-22
+
+The geology release: sections, contacts and structural analysis, plus curves, better scans and GPS maps, and your project on a phone.
+
+**Download:** `OmniGIS-Setup-1.7.0.exe` (per-user install, no admin rights), with a new user guide. Check it with `SHA256SUMS.txt`.
+
+### New
+
+- **Section studio:** geological cross-sections and terrain profiles along any line, with apparent dips, units at depth, faults,
+  drill traces and samples. PDF and SVG as vectors, JPG.
+- **Contacts from the terrain:** from strike and dip (rule of V), for volcanic deposits, and for intrusions in hills.
+- **Structural analysis:** ten views in one window, among them grade continuity by direction with the trends beside the main one, Fry,
+  fault slip and stress, slip and dilation tendency, and fracture networks.
+- **Pen:** Bézier curves for lines and polygons; edit any shape as a curve.
+- **Control points** for scanned maps, with the error of the fit. Pictures without a position ask how to place them.
+- **Google GEM-15** elevation (15 m) in Download data.
+- **Visync:** a light copy of the project for OmniField on a phone or tablet. OmniField needs a version that opens it.
+
+### Changed
+
+- One **Clip** tool replaces three: features, grids and pictures, by layer, map view, box, drawn area or typed limits.
+- The **KMZ for handheld GPS units** follows the rules those units expect.
+- The search finds more and lists the best match first.
+
+### Fixed
+
+- Interpolate, Hillshade, Shaded relief, Watershed analysis, Landforms and Lineaments run at once with their default settings.
+
+Projects from earlier versions open unchanged. One new web address (`storage.googleapis.com`, only for GEM-15) is in the IT pack.
+
 ## 1.6.1 — 2026-12-19 (first public release)
 
 The first public download. Same features as 1.6.0, prepared for release: the program is packaged with release hardening
